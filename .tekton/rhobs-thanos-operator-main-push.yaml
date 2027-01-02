@@ -590,7 +590,7 @@ spec:
         - name: name
           value: sast-crypto-scan
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-sast-crypto-scan:0.4.1@sha256:4fad1d0521c6237b810921b34a178e3a14f41e04b5972d23bc6fea15b685174f
+          value: quay.io/konflux-ci/tekton-catalog/task-sast-crypto-scan:0.4.1@sha256:02ba58c43b42ef5aa4a0914465cc30b0ed6e3277ceded4130b4e68a459fac88f
       params:
       - name: image-digest
         value: $(tasks.build-image-index.results.IMAGE_DIGEST)
